@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://deii4danv278b"]
+
+[node name="MainGame" type="Node" unique_id=1428699423]
+process_mode = 3
+
+[node name="Systems" type="Node" parent="." unique_id=1709111915]
+
+[node name="World" type="Node2D" parent="." unique_id=189705825]
+process_mode = 1
+
+[node name="LevelRoot" type="Node2D" parent="World" unique_id=524739351]
+
+[node name="EntityRoot" type="Node2D" parent="World" unique_id=794211752]
+
+[node name="EffectRoot" type="Node2D" parent="World" unique_id=565899664]
+
+[node name="HudLayer" type="CanvasLayer" parent="." unique_id=33223609]
+process_mode = 1
+layer = 10
+
+[node name="HudRoot" type="Control" parent="HudLayer" unique_id=552403114]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=353408107]
+process_mode = 2
+layer = 20
+
+[node name="PauseRoot" type="Control" parent="PauseLayer" unique_id=2103501606]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DebugLayer" type="CanvasLayer" parent="." unique_id=2052908588]
+process_mode = 3
+layer = 128
+
+[node name="DebugRoot" type="Control" parent="DebugLayer" unique_id=1158474176]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
