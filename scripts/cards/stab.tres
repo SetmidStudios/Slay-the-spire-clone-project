@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="card_data" format=3 uid="uid://soj3mfp2ytd6"]
+
+[ext_resource type="Script" uid="uid://cdsry8c7ojljd" path="res://scripts/effects/effects.gd" id="1_547a2"]
+[ext_resource type="Script" uid="uid://bck4ax1yf0wkq" path="res://scripts/cards/card_data.gd" id="2_b3qlt"]
+[ext_resource type="Script" uid="uid://b5hotce72qbcu" path="res://scripts/effects/takedamage.gd" id="2_ofl7h"]
+
+[sub_resource type="Resource" id="Resource_tefeu"]
+script = ExtResource("2_ofl7h")
+damage_amount = 1
+metadata/_custom_type_script = "uid://b5hotce72qbcu"
+
+[resource]
+script = ExtResource("2_b3qlt")
+name = "stab"
+description = "basic attack"
+effects = Array[ExtResource("1_547a2")]([SubResource("Resource_tefeu")])
+metadata/_custom_type_script = "uid://bck4ax1yf0wkq"

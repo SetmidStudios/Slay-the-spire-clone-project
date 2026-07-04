@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://brg8dh18e3t1f"]
+
+[sub_resource type="Gradient" id="Gradient_yx1rs"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ty8os"]
+gradient = SubResource("Gradient_yx1rs")
+fill_to = Vector2(0, 0.0017361111)
+
+[node name="testbackground" type="Node2D" unique_id=1862730361]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=597927990]
+position = Vector2(320, 180.00002)
+scale = Vector2(10, 5.6250005)
+texture = SubResource("GradientTexture2D_ty8os")

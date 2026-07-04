@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bnbkowbs7f8ka"]
+
+[ext_resource type="Script" uid="uid://b343kk8x727tq" path="res://scenes/card.gd" id="1_d81rb"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ty8os"]
+size = Vector2(60, 90)
+
+[node name="Card" type="Control" unique_id=1698817023]
+layout_mode = 3
+anchors_preset = 0
+scale = Vector2(0.35, 0.35)
+size_flags_horizontal = 3
+script = ExtResource("1_d81rb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1105023857]
+position = Vector2(30, 45)
+texture = SubResource("PlaceholderTexture2D_ty8os")
+
+[node name="CostLabel" type="Label" parent="." unique_id=1990294024]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.047619056
+anchor_top = -0.03174603
+anchor_right = 0.04761912
+anchor_bottom = -0.031746037
+offset_left = 8.571428
+offset_top = 2.8571427
+offset_right = 48.571426
+offset_bottom = 25.857143
+metadata/_edit_use_anchors_ = true
+
+[node name="NameLabel" type="Label" parent="." unique_id=1823732000]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.047618993
+offset_left = 8.571428
+offset_top = 22.857141
+offset_right = 51.428574
+offset_bottom = 45.85714
+metadata/_edit_use_anchors_ = true
+
+[node name="DescriptionLabel" type="RichTextLabel" parent="." unique_id=2011071595]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.047618993
+offset_left = 8.57143
+offset_top = 45.714283
+offset_right = 51.42857
+offset_bottom = 68.71428
+metadata/_edit_use_anchors_ = true

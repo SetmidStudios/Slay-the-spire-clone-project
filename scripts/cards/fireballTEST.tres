@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="card_data" format=3 uid="uid://ccyyob504wl7"]
+
+[ext_resource type="Script" uid="uid://cdsry8c7ojljd" path="res://scripts/effects/effects.gd" id="1_72j0e"]
+[ext_resource type="Script" uid="uid://b5hotce72qbcu" path="res://scripts/effects/takedamage.gd" id="2_8jnfx"]
+[ext_resource type="Script" uid="uid://bck4ax1yf0wkq" path="res://scripts/cards/card_data.gd" id="2_pk31w"]
+
+[sub_resource type="Resource" id="Resource_8jnfx"]
+script = ExtResource("2_8jnfx")
+damage_amount = 3
+metadata/_custom_type_script = "uid://b5hotce72qbcu"
+
+[resource]
+script = ExtResource("2_pk31w")
+name = "fireball"
+description = "balls of fire"
+effects = Array[ExtResource("1_72j0e")]([SubResource("Resource_8jnfx")])
+metadata/_custom_type_script = "uid://bck4ax1yf0wkq"

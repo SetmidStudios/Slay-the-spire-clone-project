@@ -1,3 +1,30 @@
 [gd_scene format=3 uid="uid://dsuit1qy8mqhp"]
 
-[node name="Main" type="Node" unique_id=1947804345]
+[ext_resource type="PackedScene" uid="uid://brg8dh18e3t1f" path="res://scenes/testbackground.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://bpnxmy5o2npbi" path="res://scenes/main.gd" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bnbkowbs7f8ka" path="res://scenes/card.tscn" id="2_0wfyh"]
+[ext_resource type="Script" uid="uid://bck4ax1yf0wkq" path="res://scripts/cards/card_data.gd" id="2_tbgi4"]
+[ext_resource type="Resource" uid="uid://soj3mfp2ytd6" path="res://scripts/cards/stab.tres" id="3_tefeu"]
+[ext_resource type="Resource" uid="uid://cu81ip8puboon" path="res://scripts/cards/slash.tres" id="5_tefeu"]
+[ext_resource type="Resource" uid="uid://ccyyob504wl7" path="res://scripts/cards/fireballTEST.tres" id="6_o6xl0"]
+
+[node name="Main" type="Node2D" unique_id=1869350991]
+script = ExtResource("1_sugp2")
+card_scene = ExtResource("2_0wfyh")
+deck = Array[ExtResource("2_tbgi4")]([ExtResource("3_tefeu"), ExtResource("5_tefeu"), ExtResource("3_tefeu"), ExtResource("5_tefeu"), ExtResource("3_tefeu"), ExtResource("5_tefeu"), ExtResource("5_tefeu"), ExtResource("5_tefeu"), ExtResource("5_tefeu"), ExtResource("6_o6xl0")])
+
+[node name="testbackground" parent="." unique_id=1862730361 instance=ExtResource("1_o5qli")]
+
+[node name="Button" type="Button" parent="." unique_id=1493865785]
+offset_left = 518.0
+offset_top = 273.0
+offset_right = 621.0
+offset_bottom = 341.0
+text = "end turn"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=467631601]
+offset_left = 151.0
+offset_top = 245.0
+offset_right = 494.0
+offset_bottom = 335.0
+size_flags_horizontal = 0

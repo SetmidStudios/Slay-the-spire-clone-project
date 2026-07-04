@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="card_data" format=3 uid="uid://cu81ip8puboon"]
+
+[ext_resource type="Script" uid="uid://cdsry8c7ojljd" path="res://scripts/effects/effects.gd" id="1_680v1"]
+[ext_resource type="Script" uid="uid://bck4ax1yf0wkq" path="res://scripts/cards/card_data.gd" id="2_ftq57"]
+[ext_resource type="Script" uid="uid://b5hotce72qbcu" path="res://scripts/effects/takedamage.gd" id="2_npnsi"]
+
+[sub_resource type="Resource" id="Resource_npnsi"]
+script = ExtResource("2_npnsi")
+damage_amount = 2
+metadata/_custom_type_script = "uid://b5hotce72qbcu"
+
+[resource]
+script = ExtResource("2_ftq57")
+name = "slash"
+description = "heavy slash"
+effects = Array[ExtResource("1_680v1")]([SubResource("Resource_npnsi")])
+metadata/_custom_type_script = "uid://bck4ax1yf0wkq"
